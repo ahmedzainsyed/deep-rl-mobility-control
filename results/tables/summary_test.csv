@@ -1,0 +1,8 @@
+,mae_mps,mae_mps,rmse_mps,rmse_mps,p95_abs_error_mps,p95_abs_error_mps,overspeed_fraction,overspeed_fraction,within_1mps_fraction,within_1mps_fraction,rms_acceleration_mps2,rms_acceleration_mps2,rms_jerk_mps3,rms_jerk_mps3,command_switches,command_switches,propulsion_energy_proxy_wh_per_km,propulsion_energy_proxy_wh_per_km,episode_return,episode_return
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+controller,,,,,,,,,,,,,,,,,,,,
+Bang-bang,0.87638,1.33609,1.5789,2.18399,3.72929,5.12508,0.007,0.01438,0.8955,0.12872,0.93947,0.4176,3.08712,0.81346,28.2,17.10233,221.50695,153.91891,-8.58456,12.39231
+Coast,6.19085,5.26895,6.35713,5.20029,7.63098,5.10271,0.1435,0.29993,0.11338,0.21372,0.23966,0.16111,0.23213,0.17301,0.0,0.0,0.0,0.0,-59.65218,49.37392
+Double DQN,1.70949,1.57578,2.19829,2.22281,4.34339,4.90856,0.61,0.36642,0.46215,0.37974,1.05409,0.4342,5.41342,2.56331,51.34,32.22761,460.23665,191.31577,-19.33781,14.82013
+Quantized PD,0.99589,1.35472,1.66753,2.15051,3.93853,5.01506,0.0125,0.02646,0.87075,0.14079,0.70914,0.47594,1.31839,0.48134,43.94,29.63341,205.83544,154.84279,-9.3285,12.60403
+Tuned PD,0.99652,1.35619,1.66687,2.15123,3.93317,5.019,0.01238,0.0265,0.8705,0.1424,0.70631,0.47813,1.24445,0.47208,29.0,27.15113,208.81582,153.40092,-9.32135,12.62206

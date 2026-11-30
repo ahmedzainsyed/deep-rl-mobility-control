@@ -1,0 +1,386 @@
+{
+  "Double DQN|Tuned PD|mae_mps|test": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 0.7129684444967067,
+    "ci95_hierarchical_bootstrap": [
+      0.47191687487442585,
+      0.9661232734116396
+    ],
+    "fraction_scenarios_dqn_better": 0.02
+  },
+  "Double DQN|Tuned PD|rmse_mps|test": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 0.5314224245172727,
+    "ci95_hierarchical_bootstrap": [
+      0.3388317861985223,
+      0.7412199420490244
+    ],
+    "fraction_scenarios_dqn_better": 0.02
+  },
+  "Double DQN|Tuned PD|rms_jerk_mps3|test": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 4.168975124419001,
+    "ci95_hierarchical_bootstrap": [
+      3.3931729962707404,
+      4.931146992819906
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Tuned PD|propulsion_energy_proxy_wh_per_km|test": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 251.4208341394866,
+    "ci95_hierarchical_bootstrap": [
+      198.38082382987318,
+      301.3321224985234
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Quantized PD|mae_mps|test": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 0.7135999629444004,
+    "ci95_hierarchical_bootstrap": [
+      0.4722334165364934,
+      0.9662503120692988
+    ],
+    "fraction_scenarios_dqn_better": 0.02
+  },
+  "Double DQN|Quantized PD|rmse_mps|test": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 0.5307607183565999,
+    "ci95_hierarchical_bootstrap": [
+      0.33861428647167563,
+      0.7403199824536292
+    ],
+    "fraction_scenarios_dqn_better": 0.02
+  },
+  "Double DQN|Quantized PD|rms_jerk_mps3|test": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 4.095032342289264,
+    "ci95_hierarchical_bootstrap": [
+      3.3210219075187535,
+      4.853722023854427
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Quantized PD|propulsion_energy_proxy_wh_per_km|test": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 254.40121303445827,
+    "ci95_hierarchical_bootstrap": [
+      201.42970480094755,
+      304.38282979244747
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Bang-bang|mae_mps|test": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 0.8331071183148643,
+    "ci95_hierarchical_bootstrap": [
+      0.5952312596597645,
+      1.0770798779072015
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Bang-bang|rmse_mps|test": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 0.6193869531902453,
+    "ci95_hierarchical_bootstrap": [
+      0.43017405539055376,
+      0.8246723284478896
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Bang-bang|rms_jerk_mps3|test": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 2.3262988224630603,
+    "ci95_hierarchical_bootstrap": [
+      1.553589752463076,
+      3.085710291951695
+    ],
+    "fraction_scenarios_dqn_better": 0.02
+  },
+  "Double DQN|Bang-bang|propulsion_energy_proxy_wh_per_km|test": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 238.72970303144095,
+    "ci95_hierarchical_bootstrap": [
+      185.50420965507826,
+      288.94821886704926
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Coast|mae_mps|test": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": -4.481360102323397,
+    "ci95_hierarchical_bootstrap": [
+      -5.611979398868162,
+      -3.3822057193730357
+    ],
+    "fraction_scenarios_dqn_better": 0.94
+  },
+  "Double DQN|Coast|rmse_mps|test": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": -4.1588383401196385,
+    "ci95_hierarchical_bootstrap": [
+      -5.077225041920385,
+      -3.2441482009311358
+    ],
+    "fraction_scenarios_dqn_better": 0.96
+  },
+  "Double DQN|Coast|rms_jerk_mps3|test": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 5.18129516725742,
+    "ci95_hierarchical_bootstrap": [
+      4.389959688130906,
+      5.970894608639038
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Coast|propulsion_energy_proxy_wh_per_km|test": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 50,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 460.2366515810491,
+    "ci95_hierarchical_bootstrap": [
+      397.5632152051278,
+      519.832114692468
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Tuned PD|mae_mps|stress": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 1.3792808781277717,
+    "ci95_hierarchical_bootstrap": [
+      0.9702041442125323,
+      1.8162785925382912
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Tuned PD|rmse_mps|stress": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 1.1844468977088445,
+    "ci95_hierarchical_bootstrap": [
+      0.8090481163474511,
+      1.6221102884482377
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Tuned PD|rms_jerk_mps3|stress": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 3.6933538807706485,
+    "ci95_hierarchical_bootstrap": [
+      2.664384846630593,
+      4.809797109237752
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Tuned PD|propulsion_energy_proxy_wh_per_km|stress": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 220.02541759307377,
+    "ci95_hierarchical_bootstrap": [
+      153.15613122294735,
+      281.050307938501
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Quantized PD|mae_mps|stress": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 1.3812409220359574,
+    "ci95_hierarchical_bootstrap": [
+      0.9733011651309788,
+      1.8179644562489512
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Quantized PD|rmse_mps|stress": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 1.1864392773564985,
+    "ci95_hierarchical_bootstrap": [
+      0.8108431548751235,
+      1.6234495183669144
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Quantized PD|rms_jerk_mps3|stress": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 3.6093953547970368,
+    "ci95_hierarchical_bootstrap": [
+      2.5865892273913795,
+      4.712544501835702
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Quantized PD|propulsion_energy_proxy_wh_per_km|stress": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 222.3306438241495,
+    "ci95_hierarchical_bootstrap": [
+      155.54597585157816,
+      283.5897093038922
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Bang-bang|mae_mps|stress": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 1.497488663829248,
+    "ci95_hierarchical_bootstrap": [
+      1.0993515277529018,
+      1.9235619646731426
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Bang-bang|rmse_mps|stress": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 1.2921623595617966,
+    "ci95_hierarchical_bootstrap": [
+      0.9127605258919675,
+      1.7265177785157295
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Bang-bang|rms_jerk_mps3|stress": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 1.6110511786785164,
+    "ci95_hierarchical_bootstrap": [
+      0.5605144908792149,
+      2.679207324093653
+    ],
+    "fraction_scenarios_dqn_better": 0.1
+  },
+  "Double DQN|Bang-bang|propulsion_energy_proxy_wh_per_km|stress": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 205.49824644114292,
+    "ci95_hierarchical_bootstrap": [
+      139.47153582300118,
+      265.1994753106198
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Coast|mae_mps|stress": {
+    "metric": "mae_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": -3.372447686832818,
+    "ci95_hierarchical_bootstrap": [
+      -4.8472898874923995,
+      -2.023742773551504
+    ],
+    "fraction_scenarios_dqn_better": 0.8666666666666667
+  },
+  "Double DQN|Coast|rmse_mps|stress": {
+    "metric": "rmse_mps",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": -3.1748375918435716,
+    "ci95_hierarchical_bootstrap": [
+      -4.392682016540158,
+      -2.0312542411269954
+    ],
+    "fraction_scenarios_dqn_better": 0.9
+  },
+  "Double DQN|Coast|rms_jerk_mps3|stress": {
+    "metric": "rms_jerk_mps3",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 4.955975719044134,
+    "ci95_hierarchical_bootstrap": [
+      3.875226220974761,
+      6.208919122941186
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  },
+  "Double DQN|Coast|propulsion_energy_proxy_wh_per_km|stress": {
+    "metric": "propulsion_energy_proxy_wh_per_km",
+    "difference_definition": "DQN minus baseline; negative favours DQN for error/cost metrics",
+    "n_paired_scenarios": 30,
+    "n_policy_training_seeds": 5,
+    "mean_paired_difference": 397.26050679842615,
+    "ci95_hierarchical_bootstrap": [
+      317.47481848893534,
+      466.5015592178493
+    ],
+    "fraction_scenarios_dqn_better": 0.0
+  }
+}
