@@ -32,13 +32,6 @@ The saved experiment was run on CPU with five independent DQN training seeds (17
 
 **Interpretation:** The implementation demonstrates a complete Double DQN workflow and a measurable improvement over doing nothing. It also exposes a significant performance gap versus conventional feedback control. It should not be described as a better, safer, more efficient or deployment-ready vehicle controller.
 
-## CV-safe project wording
-
-Use wording that describes the engineering work and measured evaluation, not a control-performance win:
-
-- Constructed a 13-state vehicle simulator and PyTorch Double DQN with 21 drive/brake actions across 5 seeds and 160K steps.
-- Quantified five DQN policies on 50 held-out cases versus tuned PD and bang-bang, with 1.71 m/s MAE and 5.41 m/s³ RMS jerk.
-
 The measured results show that this DQN configuration did not outperform conventional baselines. Do not describe it as improving vehicle stability, comfort, energy efficiency or control accuracy.
 
 ## Research question
