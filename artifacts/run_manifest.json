@@ -1,0 +1,24 @@
+{
+  "project": "Simulation-Based Deep Reinforcement Learning for Intelligent Mobility Control",
+  "algorithm": "Double DQN",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "gymnasium_available_at_execution": false,
+  "device": "cpu",
+  "training_seeds": [
+    17,
+    29,
+    41,
+    53,
+    67
+  ],
+  "training_episodes_per_seed": 200,
+  "test_scenarios": 50,
+  "stress_scenarios": 30,
+  "validation_scenarios": 20,
+  "observation_dimensions": 13,
+  "action_dimensions": 21
+}

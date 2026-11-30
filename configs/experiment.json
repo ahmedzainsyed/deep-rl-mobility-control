@@ -1,0 +1,112 @@
+{
+  "simulation": {
+    "dt_s": 0.1,
+    "episode_steps": 160,
+    "max_speed_mps": 33.33,
+    "max_accel_mps2": 2.8,
+    "max_decel_mps2": 5.5,
+    "sensor_noise_std": 0.005,
+    "actuator_throttle_tau_s": 0.25,
+    "actuator_brake_tau_s": 0.18,
+    "domain_randomization": {
+      "mass_kg": [
+        1200.0,
+        1800.0
+      ],
+      "road_grade_pct": [
+        -5.0,
+        5.0
+      ],
+      "rolling_resistance": [
+        0.009,
+        0.015
+      ],
+      "drag_area_m2": [
+        0.55,
+        0.75
+      ],
+      "max_power_kw": [
+        85.0,
+        125.0
+      ],
+      "max_brake_force_n": [
+        7500.0,
+        10500.0
+      ]
+    },
+    "stress_randomization": {
+      "mass_kg": [
+        1000.0,
+        2000.0
+      ],
+      "road_grade_pct": [
+        -7.0,
+        7.0
+      ],
+      "rolling_resistance": [
+        0.008,
+        0.017
+      ],
+      "drag_area_m2": [
+        0.48,
+        0.84
+      ],
+      "max_power_kw": [
+        75.0,
+        135.0
+      ],
+      "max_brake_force_n": [
+        6800.0,
+        11200.0
+      ]
+    },
+    "target_speed_mps": [
+      7.0,
+      25.0
+    ],
+    "initial_speed_mps": [
+      0.0,
+      5.0
+    ],
+    "initial_speed_near_target_probability": 0.65,
+    "initial_speed_target_offset_mps": [
+      -5.0,
+      5.0
+    ],
+    "reward_gamma": 0.99,
+    "potential_shaping_scale": 3.0
+  },
+  "agent": {
+    "hidden_dim": 96,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "batch_size": 96,
+    "replay_capacity": 60000,
+    "learning_starts": 1200,
+    "train_frequency": 8,
+    "target_tau": 0.005,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.04,
+    "epsilon_decay_steps": 30000,
+    "gradient_clip_norm": 10.0
+  },
+  "experiment": {
+    "training_seeds": [
+      17,
+      29,
+      41,
+      53,
+      67
+    ],
+    "training_episodes_per_seed": 200,
+    "validation_seeds": [
+      2000,
+      2019
+    ],
+    "test_seed_start": 10000,
+    "test_episodes": 50,
+    "stress_seed_start": 20000,
+    "stress_episodes": 30,
+    "bootstrap_resamples": 5000
+  }
+}
