@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the research references listed in SOURCES.md."
+title: "Simulation-Based Deep Reinforcement Learning for Intelligent Mobility Control"
+authors:
+  - family-names: Ahmed
+    given-names: Syed Zain
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+type: software

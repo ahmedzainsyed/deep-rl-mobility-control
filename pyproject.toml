@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mobility-control-dqn"
+version = "1.0.0"
+description = "Reproducible Double DQN study for simulated longitudinal vehicle speed control"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Syed Zain Ahmed"}]
+dependencies = [
+  "numpy>=1.24,<3.0",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "torch>=2.1",
+  "gymnasium>=0.29,<2.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+
+[project.scripts]
+mobility-control = "mobility_control.experiment:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
